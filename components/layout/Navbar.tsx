@@ -39,7 +39,10 @@ export default function Navbar() {
           <div className="flex items-center justify-between h-16 md:h-[72px]">
             {/* Logo */}
             <Link href="/" className="flex items-center gap-3 shrink-0">
-              <Image src="/cla-logo.png" alt="Cecilia Learning Academy Logo" width={52} height={52} className="object-contain" priority />
+              <span className="relative block shrink-0">
+                <Image src="/cla-logo.png" alt="Cecilia Learning Academy Logo" width={52} height={52} className="object-contain" priority />
+                <span aria-hidden="true" className="pointer-events-none absolute -bottom-0.5 -right-1 text-base leading-none">🎄</span>
+              </span>
               <div className="hidden sm:block leading-tight">
                 <div className="font-display font-bold text-navy text-base">Cecilia Learning</div>
                 <div className="font-display text-crimson text-sm">Academy</div>
