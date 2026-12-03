@@ -41,7 +41,14 @@ export default function Navbar() {
             <Link href="/" className="flex items-center gap-3 shrink-0">
               <span className="relative block shrink-0">
                 <Image src="/cla-logo.png" alt="Cecilia Learning Academy Logo" width={52} height={52} className="object-contain" priority />
-                <span aria-hidden="true" className="pointer-events-none absolute -bottom-0.5 -right-1 text-base leading-none">🎄</span>
+                <span aria-hidden="true" className="pointer-events-none absolute -bottom-1 -right-2 block h-7 w-6 drop-shadow-sm">
+                  <span className="absolute bottom-0 left-1/2 h-1.5 w-1 -translate-x-1/2 rounded-sm bg-amber-800" />
+                  <span className="absolute inset-x-0 bottom-[3px] top-[6px] bg-gradient-to-br from-emerald-500 to-emerald-900 [clip-path:polygon(50%_0,76%_37%,64%_37%,88%_68%,73%_68%,100%_100%,0_100%,27%_68%,12%_68%,36%_37%,24%_37%)]" />
+                  <span className="absolute left-1/2 top-0 h-2 w-2 -translate-x-1/2 bg-amber-400 [clip-path:polygon(50%_0,62%_35%,100%_38%,71%_62%,80%_100%,50%_78%,20%_100%,29%_62%,0_38%,38%_35%)]" />
+                  <span className="absolute left-[10px] top-[11px] h-[3px] w-[3px] rounded-full bg-amber-200" />
+                  <span className="absolute left-[13px] top-[16px] h-[3px] w-[3px] rounded-full bg-rose-300" />
+                  <span className="absolute bottom-[5px] left-[7px] h-[3px] w-[3px] rounded-full bg-white" />
+                </span>
               </span>
               <div className="hidden sm:block leading-tight">
                 <div className="font-display font-bold text-navy text-base">Cecilia Learning</div>
